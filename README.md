@@ -4,22 +4,10 @@
     <img src="https://github.com/cetigerlily/cetigerlily/blob/main/images/tigerlily-icon.png" width="40" height="40" />
   </h3>
   <p>
-    an aspiring software engineer with a passion for designing impactful solutions
+    a software engineer with a passion for designing impactful solutions
   </p>
 </i>
 <hr>
-<p>
-  <img src="https://github.com/cetigerlily/cetigerlily/blob/main/images/star-icon.png" width="20" height="20" />
-  currently a year 4 computer science major at NUS focusing on SWE and AI/ML
-</p>
-<p>
-  <img src="https://github.com/cetigerlily/cetigerlily/blob/main/images/star-icon.png" width="20" height="20" />
-  passionate about tech for good and empowering women in tech
-</p>
-<p>
-  <img src="https://github.com/cetigerlily/cetigerlily/blob/main/images/star-icon.png" width="20" height="20" />
-  fun fact: the tigerlily from cetigerlily refers to my middle name
-</p>
 <i>
   <h4>
     my toolbox
